@@ -1,0 +1,20 @@
+# A chave "version:" foi omitida: ela é obsoleta no Docker Compose v2 e só gera aviso.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: reservapro-api:v1
+    container_name: reservapro-compose-app
+    restart: always
+    ports:
+      - "8080:3000"
+    environment:
+      - PORT=3000
+      - NODE_ENV=production
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
