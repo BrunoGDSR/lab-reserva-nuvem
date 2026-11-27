@@ -1,7 +1,7 @@
 # ARQUITETURA.md – ReservaPro: Manutenção, Nuvem e Arquitetura
 
 **Disciplina:** Engenharia de Software II – Módulo 05
-**Integrantes:** _(preencher)_ – Engenheiro de Software / Arquiteto Cloud
+**Integrante:** Bruno Rocha – Engenheiro de Software / Arquiteto Cloud
 
 ---
 
